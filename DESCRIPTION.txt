@@ -1,0 +1,10 @@
+Package: PackageMartina
+Type: Package
+Title: Title
+Version: 0.9 
+Authors@R: Martina Francesconi
+Description: Add description
+Depends: R (>= 3.4.0)
+License: GPL-2
+Author: Martina Francesconi [aut, cre],
+Mainainer: Martina Francesconi <martina.francesconi@phd.unipi.it>
